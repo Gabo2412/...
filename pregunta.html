@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Quieres ser mi San Valentín?</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .contenedor-pregunta { text-align: center; margin-top: 20vh; }
+        .botones { margin-top: 30px; position: relative; }
+        #btn-no {position: absolute; transition: 0.2s; background-color: #ff4d6d; color: white; padding: 15px 30px; border-radius: 50px; text-decoration: none; font-size: 20px;  }
+        .btn-si { padding-left: #ff4d6d; color: white; padding: 15px 30px; border-radius: 50px; text-decoration: none; font-size: 20px; }
+    </style>
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+    <div class="contenedor-pregunta">
+    <h1>¿Quieres ser mi San Valentín Atrasado? ❤️</h1>
+    
+    <div class="contenedor-botones">
+        <a href="celebracion.html" class="btn-si">¡SÍ, Obvio que quiero!
+        </a>
+        <button id="btn-no" onmouseover="moverBotonNo()">Claro que no, wacala</button>
+    </div>
+</div>
+
+    <script>
+        function moverBotonNo() {
+            const btnNo = document.getElementById('btn-no');
+            // Hace que el botón "No" salte a un lugar aleatorio cuando intentas tocarlo
+            const x = Math.random() * (window.innerWidth - btnNo.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btnNo.offsetHeight);
+            btnNo.style.left = x + 'px';
+            btnNo.style.top = y + 'px';
+        }
+    </script>
+</body>
+</html>

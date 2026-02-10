@@ -1,0 +1,87 @@
+body {
+    
+    background-color: #ffe4e1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+
+}
+
+.carta{
+
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+
+}
+
+.eso{
+
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+
+
+}
+
+.fotopareja{
+
+    border-radius: 10px;
+    width: 100%;
+
+}
+
+h1{
+
+    color: #ff4d6d;
+
+}
+
+p{
+
+    color: #ff4d6d;
+
+}
+
+a{
+
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+
+}
+
+button:hover{
+
+    background-color: #c9184a;
+
+}
+
+#mensaje-secreto {
+    display: none;
+    margin-top: 20px;
+    color: #ff4d6d !important; /* Esto obliga al navegador a usar este color */
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    line-height: 1.5;
+    animation: latido 1.5s infinite;
+}
+
+
+
